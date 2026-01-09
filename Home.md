@@ -11,3 +11,4 @@ Some Ideas based on feedback.
 - [ ] Add simple flow for basic things
 - [ ] Add bug fix shortcuts
 - [ ] Make it more obvious how to add a unit to an intent or enhance an intent
+- [ ] Evaluate options to share bolt artefacts like ddd model and technical design between bolts as shared memory bank artefacts.
