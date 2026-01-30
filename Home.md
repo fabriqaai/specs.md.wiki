@@ -17,5 +17,6 @@ Some Ideas based on feedback.
 - [ ] fire flow has brownfield, improve standards folder
 - [ ] add a discovery flow to capture usecases, research tasks, sequential thinking usages etc to creates ideas. ı do this normally before I start capture these
 - [ ] meta prompting a s a flow or as a skill in fire flow? 
+- [ ] create a flow for content/document writing and presentation etc creation. 
 
 
